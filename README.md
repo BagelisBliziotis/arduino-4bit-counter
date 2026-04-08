@@ -13,3 +13,5 @@ Each nuber from 0 to 15 is displayed by explicitly setting the right pins HIGH a
 What i learned:
 -Naming a variable properly helps a lot in debuging and understand what you are coding
 Coordinating multiple output pins and mapping them clearly to hardware
+DEMO:
+![ezgif com-optimize (1)](https://github.com/user-attachments/assets/cb02276a-06f3-41f2-a266-ee7705c2b7c7)
