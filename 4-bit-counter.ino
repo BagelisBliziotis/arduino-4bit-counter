@@ -1,0 +1,165 @@
+int a1=8;
+int a2=7;
+int a4=6;
+int a8=5;
+int dt1=200;
+int dt2=600;
+void setup() {
+ pinMode(a1,OUTPUT);
+ pinMode(a2,OUTPUT);
+ pinMode(a4,OUTPUT);
+ pinMode(a8,OUTPUT);
+
+}
+
+void loop() {
+//Start(blink)
+  digitalWrite(a1,HIGH);
+  digitalWrite(a2,HIGH);
+  digitalWrite(a4,HIGH);
+  digitalWrite(a8,HIGH);
+  delay(dt1);
+  digitalWrite(a1,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a8,LOW);
+  delay(dt1);
+  digitalWrite(a1,HIGH);
+  digitalWrite(a2,HIGH);
+  digitalWrite(a4,HIGH);
+  digitalWrite(a8,HIGH);
+  delay(dt1);
+  digitalWrite(a1,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a8,LOW);
+  delay(dt1);
+  digitalWrite(a1,HIGH);
+  digitalWrite(a2,HIGH);
+  digitalWrite(a4,HIGH);
+  digitalWrite(a8,HIGH);
+  delay(dt1);
+  digitalWrite(a1,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a8,LOW);
+  delay(dt2);
+
+//0
+  digitalWrite(a1,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a8,LOW);
+  
+//1
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a1,LOW);
+  delay(dt2);
+//2
+  digitalWrite(a2,HIGH);
+  delay(dt1);
+  digitalWrite(a2,LOW);
+  delay(dt2);
+//3
+  digitalWrite(a1,HIGH);
+  digitalWrite(a2,HIGH);
+  delay(dt1);
+  digitalWrite(a1,LOW);
+  digitalWrite(a2,LOW);
+  delay(dt2);
+//4
+  digitalWrite(a4,HIGH);
+  delay(dt1);
+  digitalWrite(a4,LOW);
+  delay(dt2);
+ //5
+  digitalWrite(a4,HIGH);
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a4,LOW);
+  digitalWrite(a1,LOW);
+  delay(dt2);
+//6
+  digitalWrite(a4,HIGH);
+  digitalWrite(a2,HIGH);
+  delay(dt1);
+  digitalWrite(a4,LOW);
+  digitalWrite(a2,LOW);
+  delay(dt2);
+//7
+  digitalWrite(a4,HIGH);
+  digitalWrite(a2,HIGH);
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a4,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a1,LOW);
+  delay(dt2);
+//8
+  digitalWrite(a8,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  delay(dt2);
+//9
+  digitalWrite(a8,HIGH);
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  digitalWrite(a1,LOW);
+  delay(dt2);
+//10
+  digitalWrite(a8,HIGH);
+  digitalWrite(a2,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  digitalWrite(a2,LOW);
+  delay(dt2);
+//11
+  digitalWrite(a8,HIGH);
+  digitalWrite(a2,HIGH);
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a1,LOW);
+  delay(dt2);  
+//12
+  digitalWrite(a8,HIGH);
+  digitalWrite(a4,HIGH);
+  delay(dt1);
+  digitalWrite(a4,LOW);
+  digitalWrite(a8,LOW);
+  delay(dt2);
+//13
+  digitalWrite(a8,HIGH);
+  digitalWrite(a4,HIGH);
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a1,LOW);
+  delay(dt2);
+//14
+  digitalWrite(a8,HIGH);
+  digitalWrite(a4,HIGH);
+  digitalWrite(a2,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a2,LOW);
+  delay(dt2);
+//15
+  digitalWrite(a8,HIGH);
+  digitalWrite(a4,HIGH);
+  digitalWrite(a2,HIGH);
+  digitalWrite(a1,HIGH);
+  delay(dt1);
+  digitalWrite(a8,LOW);
+  digitalWrite(a4,LOW);
+  digitalWrite(a2,LOW);
+  digitalWrite(a1,LOW);
+  delay(dt2);
+
+}
+
